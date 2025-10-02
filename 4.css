@@ -1,0 +1,129 @@
+html, body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: hsl(0, 100%, 79%);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.menu {
+    background-color: #333;
+    padding: 10px;
+}
+.menu > ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.menu > ul > li {
+    position: relative;
+    margin-right: 20px;
+}
+
+.menu > ul > li > a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    display: block;
+}
+
+.menu > ul > li > a:hover {
+    background: #444;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: left ;
+    position: relative;
+}
+
+.logo {
+    width: 35px;
+    height: auto;
+}
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+@media (max-width: 600px) {
+  .logo {
+    position: static;
+    display: block;
+    margin: 0 auto 10px;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  form {
+    width: 100%;
+    padding: 0 10px;
+  }
+}
+.text-box {
+    flex: 1;
+    border: none;
+    padding: 15px;
+    margin: 20px;
+    background-color: none;
+    border-radius: 8px;
+    font-size: 18px;
+    text-align: center;
+}
+/* --- Адаптив для телефонов --- */
+@media (max-width: 600px) {
+  /* Меню */
+  .menu > ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu > ul > li {
+    margin: 5px 0;
+  }
+
+  /* Заголовок и логотип */
+  header h1 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .logo {
+    width: 28px;
+    margin: 0 5px;
+  }
+
+  /* Блок с контактами */
+  .text-box {
+    font-size: 16px;
+    margin: 10px;
+    padding: 10px;
+  }
+
+  .contact-info p {
+    margin: 8px 0;
+    font-size: 15px;
+  }
+
+  .contact-info a {
+    display: inline-block;
+    word-break: break-word; /* если длинная почта или номер */
+  }
+
+  /* Футер */
+  footer {
+    font-size: 14px;
+    padding: 8px;
+  }
+}
